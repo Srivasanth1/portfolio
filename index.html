@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio – Srivasanth Ravichandran</title>
+  <style>
+
+    html {
+        scroll-behavior: smooth;
+    }
+    body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+        background-color: #f9f9f9;
+        color: #333;
+        scroll-behavior: smooth; /* Smooth scroll */
+    }
+
+    .navitems.active 
+    {
+        background-color: #0073e6; /* blue background */
+        color: #ffffff;            /* white text */
+        box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      padding: 1rem 2rem;
+      background-color: #ffffff;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      justify-content: space-between;
+      z-index: 1000;
+    }
+
+    header .name {
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+
+    .navbar {
+      display: flex;
+      padding-right: 60px;
+    }
+
+    .navitems {
+      margin-left: 0.5rem;
+      padding: 0.5rem 1rem;
+      font-weight: 600;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      text-decoration: none;
+      color: #000000;
+    }
+
+    .navitems:hover {
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      background-color: #ffffff;
+    }
+
+    /* Full screen sections */
+    section {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 2rem;
+      box-sizing: border-box;
+    }
+
+    /* About Section */
+    .about {
+      max-width: 600px;
+      text-align: center;
+    }
+
+    .about h1 {
+      margin-bottom: 1rem;
+    }
+
+    /* Projects Section */
+    .projects {
+      background-color: #f1f5f9;
+      flex-direction: column;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      width: 100%;
+      max-width: 1200px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+
+    .card h2 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #555;
+      margin-bottom: 1rem;
+      line-height: 1.5;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.5rem 1rem;
+      background-color: #0073e6;
+      color: #fff;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn:hover {
+      background-color: #005bb5;
+    }
+
+    /* Offset for fixed header */
+    section {
+      scroll-margin-top: 80px;
+    }
+  </style>
+</head>
+
+
+
+<body>
+  <header>
+    <div class="name">Srivasanth Ravichandran</div>
+    <nav class="navbar">
+      <a href="#about" class="navitems">About me</a>
+      <a href="#projects" class="navitems">Projects</a>
+      <a href="#contact" class="navitems">Contact</a>
+    </nav>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="about">
+      <h1>About Me</h1>
+      <p>
+        Hi, I’m Srivasanth Ravichandran — a creative and detail-oriented UI/UX Designer with 1 year of experience in crafting intuitive interfaces and enhancing user experiences through SAP Build Apps and SAP Service Cloud (C4C V2). I specialize in wireframing, prototyping, and front-end design. Passionate about building user-friendly digital solutions that streamline workflows, improve business efficiency, and deliver meaningful experiences.
+      </p>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <h1>My Projects</h1>
+    <div class="projects-grid">
+      <div class="card">
+        <h2>CRM Dashboard</h2>
+        <p>The CRM Dashboard is designed to give small businesses a clear overview of their sales activities and opportunities.</p>
+        <a href="https://www.figma.com/design/9W3joNBeIKA1bwjDJVhMIy/CRM-for-small-Business?node-id=0-1&t=eLYO84T8EiuWzLia-1" class="btn">View More</a>
+      </div>
+      <div class="card">
+        <h2>Food Ordering Application</h2>
+        <p>A small food delivery application which allows the user to order pizza from a local shop.</p>
+        <a href="https://www.figma.com/design/DqDtTxx9zmxPqDbzyvXUiJ/Food-delivery-application?node-id=0-1&t=f3fRSjEfj9rNSXSE-1" class="btn">View More</a>
+      </div>
+      <div class="card">
+        <h2>Bouquet shop</h2>
+        <p>An website landing page which allows the user to buy bouquets.</p>
+        <a href="https://www.figma.com/design/0o2ltXE7sxJcxvVLOWawi7/Untitled?node-id=0-1&t=b7weR9gfrOXpfvyf-1" class="btn">View More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" style="flex-direction: column; text-align: center;">
+  <h1>Contact Me</h1>
+  <div style="display: flex; gap: 2rem; justify-content: center; align-items: center; margin-top: 1rem;">
+    
+    <!-- Email -->
+    <a href="mailto:srivasanthravi44@gmail.com" style="text-decoration: none; color: #000; display: flex; align-items: center; gap: 0.5rem;">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="#0073e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+        <polyline points="22,6 12,13 2,6"/>
+      </svg>
+      <span>Email Me</span>
+    </a>
+
+    <!-- Phone -->
+    <a href="tel:+911234567890" style="text-decoration: none; color: #000; display: flex; align-items: center; gap: 0.5rem;">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="#0073e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.86 19.86 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.86 19.86 0 0 1-3.07-8.63A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13 1.21.43 2.39.88 3.53a2 2 0 0 1-.45 2.11L8.09 10.91a16 16 0 0 0 6 6l1.55-1.55a2 2 0 0 1 2.11-.45c1.14.45 2.32.75 3.53.88a2 2 0 0 1 1.72 2z"/>
+      </svg>
+      <span>+91 9047535229</span>
+    </a>
+
+  </div>
+</section>
+<script>
+  const sections = document.querySelectorAll("section");
+  const navItems = document.querySelectorAll(".navitems");
+
+  window.addEventListener("scroll", () => {
+    let current = "";
+
+    sections.forEach(section => {
+      const sectionTop = section.offsetTop - 100; // offset for fixed header
+      const sectionHeight = section.clientHeight;
+      if (pageYOffset >= sectionTop && pageYOffset < sectionTop + sectionHeight) {
+        current = section.getAttribute("id");
+      }
+    });
+
+    navItems.forEach(nav => {
+      nav.classList.remove("active");
+      if (nav.getAttribute("href") === "#" + current) {
+        nav.classList.add("active");
+      }
+    });
+  });
+</script>
+</body>
+</html>
